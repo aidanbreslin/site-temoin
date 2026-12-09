@@ -8,9 +8,15 @@
     "sous_titre": "Pilates, yoga et bien-être au cœur de Genève.",
     "bouton": "Réserver un cours",
     "images": [
-      { "image": "", "legende": "pilates reformer" },
-      { "image": "", "legende": "le studio" },
-      { "image": "", "legende": "yoga" }
+      {
+        "legende": "pilates reformer"
+      },
+      {
+        "legende": "le studio"
+      },
+      {
+        "legende": "yoga"
+      }
     ]
   },
   "intro": {
@@ -22,28 +28,135 @@
     "titre": "Nos cours",
     "texte": "Des séances pensées pour se sentir bien dans son corps et dans sa tête.",
     "liste": [
-      { "nom": "Pilates Reformer", "tag": "force" },
-      { "nom": "Pilates Mat", "tag": "posture" },
-      { "nom": "Yoga Flow", "tag": "souffle" },
-      { "nom": "Stretching", "tag": "souplesse" },
-      { "nom": "Barre", "tag": "tonus" }
-    ],
-    "image": ""
+      {
+        "nom": "Pilates Reformer",
+        "tag": "force"
+      },
+      {
+        "nom": "Pilates Mat",
+        "tag": "posture"
+      },
+      {
+        "nom": "Yoga Flow",
+        "tag": "souffle"
+      },
+      {
+        "nom": "Stretching",
+        "tag": "souplesse"
+      },
+      {
+        "nom": "Barre",
+        "tag": "tonus"
+      }
+    ]
   },
   "planning": [
-    { "jour": "Lundi", "creneaux": [ { "heure": "07:00", "cours": "Pilates Reformer" }, { "heure": "12:15", "cours": "Yoga Flow" }, { "heure": "18:30", "cours": "Pilates Mat" } ] },
-    { "jour": "Mardi", "creneaux": [ { "heure": "07:00", "cours": "Barre" }, { "heure": "17:30", "cours": "Pilates Reformer" } ] },
-    { "jour": "Mercredi", "creneaux": [ { "heure": "12:15", "cours": "Pilates Reformer" }, { "heure": "19:00", "cours": "Yoga Flow" } ] },
-    { "jour": "Jeudi", "creneaux": [ { "heure": "07:00", "cours": "Pilates Mat" }, { "heure": "18:30", "cours": "Stretching" } ] },
-    { "jour": "Vendredi", "creneaux": [ { "heure": "12:15", "cours": "Barre" }, { "heure": "17:30", "cours": "Pilates Reformer" } ] },
-    { "jour": "Samedi", "creneaux": [ { "heure": "09:00", "cours": "Pilates Reformer" }, { "heure": "10:15", "cours": "Yoga Flow" } ] }
+    {
+      "jour": "Lundi",
+      "creneaux": [
+        {
+          "heure": "08:00",
+          "cours": "Pilates Reformer"
+        },
+        {
+          "heure": "12:15",
+          "cours": "Yoga Flow"
+        },
+        {
+          "heure": "18:30",
+          "cours": "Pilates Mat"
+        }
+      ]
+    },
+    {
+      "jour": "Mardi",
+      "creneaux": [
+        {
+          "heure": "07:00",
+          "cours": "Barre"
+        },
+        {
+          "heure": "17:30",
+          "cours": "Pilates Reformer"
+        }
+      ]
+    },
+    {
+      "jour": "Mercredi",
+      "creneaux": [
+        {
+          "heure": "12:15",
+          "cours": "Pilates Reformer"
+        },
+        {
+          "heure": "19:00",
+          "cours": "Yoga Flow"
+        }
+      ]
+    },
+    {
+      "jour": "Jeudi",
+      "creneaux": [
+        {
+          "heure": "07:00",
+          "cours": "Pilates Mat"
+        },
+        {
+          "heure": "18:30",
+          "cours": "Stretching"
+        }
+      ]
+    },
+    {
+      "jour": "Vendredi",
+      "creneaux": [
+        {
+          "heure": "12:15",
+          "cours": "Barre"
+        },
+        {
+          "heure": "17:30",
+          "cours": "Pilates Reformer"
+        }
+      ]
+    },
+    {
+      "jour": "Samedi",
+      "creneaux": [
+        {
+          "heure": "09:00",
+          "cours": "Pilates Reformer"
+        },
+        {
+          "heure": "10:15",
+          "cours": "Yoga Flow"
+        }
+      ]
+    }
   ],
   "offres": [
-    { "etiquette": "découvrir", "nom": "Cours d'essai", "prix": "25 CHF", "texte": "Un premier cours pour rencontrer l'équipe et le studio.", "mise_en_avant": false },
-    { "etiquette": "le plus choisi", "nom": "Abonnement mensuel", "prix": "190 CHF / mois", "texte": "Cours illimités, Pilates et yoga.", "mise_en_avant": true },
-    { "etiquette": "flexible", "nom": "Carte 10 cours", "prix": "280 CHF", "texte": "À votre rythme, valable 6 mois.", "mise_en_avant": false }
+    {
+      "etiquette": "découvrir",
+      "nom": "Cours d'essai",
+      "prix": "25 CHF",
+      "texte": "Un premier cours pour rencontrer l'équipe et le studio.",
+      "mise_en_avant": false
+    },
+    {
+      "etiquette": "le plus choisi",
+      "nom": "Abonnement mensuel",
+      "prix": "190 CHF / mois",
+      "texte": "Cours illimités, Pilates et yoga.",
+      "mise_en_avant": true
+    },
+    {
+      "etiquette": "flexible",
+      "nom": "Carte 10 cours",
+      "prix": "280 CHF",
+      "texte": "À votre rythme, valable 6 mois.",
+      "mise_en_avant": false
+    }
   ],
-  "lien_reservation": "",
   "contact": {
     "adresse": "Rue Exemple 1",
     "ville": "1200 Genève",
