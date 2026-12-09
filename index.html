@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Studio Lumen — site de démonstration</title>
+<meta name="claude:search" content="Site de démonstration d'un studio fictif de Pilates et de yoga. Page d'accueil complète avec planning de la semaine, cours, tarifs et contact, dans des tons crème, brun et or avec une typographie serif élégante. Le contenu est chargé depuis un fichier modifiable par un espace d'édition.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F5F0E8;--ivory:#FBF8F3;--beige:#E8DDCD;--sand:#D9C8B0;--brown:#8B5E3C;--deep:#3A2A1E;--soft:#7A6656;--gold:#B8955A;--line:#CDBFAD}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--deep);font-family:Inter,sans-serif;font-weight:300;font-size:16px;line-height:1.65}
+.serif{font-family:Cardo,serif;font-weight:400}
+.wrap{max-width:1300px;margin:0 auto;padding:0 60px}
+.sp{font-size:13px;letter-spacing:.28em;text-transform:lowercase;color:var(--soft)}
+a{color:inherit;text-decoration:none}
+.top{background:var(--brown);color:var(--ivory);text-align:center;font-family:Cardo,serif;font-size:15px;letter-spacing:.08em;padding:11px 16px}
+.top u{text-underline-offset:3px;text-decoration-color:var(--gold)}
+header{text-align:center;padding:34px 0 0}
+.mark{width:120px;height:64px;border:1.5px dashed var(--gold);margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brown);text-align:center;line-height:1.3}
+.logo{font-family:Cardo,serif;font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);line-height:1}
+.logo small{display:block;font-family:Inter;font-size:10px;letter-spacing:.5em;color:var(--brown);margin-top:8px}
+.menu{display:flex;justify-content:center;gap:46px;font-size:14px;color:var(--soft);padding:26px 0 22px;border-bottom:1px solid var(--line)}
+.menu a:first-child{color:var(--deep);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.hero{text-align:center;padding:84px 0 70px}
+.hero h1{font-size:96px;line-height:1;color:var(--deep)}
+.hero h1 em{font-style:italic;color:var(--brown)}
+.hero p.sub{font-family:Cardo,serif;font-size:26px;color:var(--soft);margin-top:18px}
+.book{display:inline-flex;gap:12px;align-items:center;font-family:Cardo,serif;font-size:22px;margin-top:34px;border-bottom:1px solid var(--gold);padding-bottom:4px;color:var(--deep)}
+.book i{font-style:normal;color:var(--gold)}
+.ph{background:linear-gradient(160deg,var(--beige),var(--sand));position:relative;overflow:hidden}
+.ph::after{content:"Votre photo\A" attr(data-l);white-space:pre-line;position:absolute;left:10%;right:10%;top:50%;transform:translateY(-50%);text-align:center;font-family:Cardo,serif;font-size:30px;line-height:1.25;color:var(--brown)}
+.ph.dk{background:linear-gradient(160deg,#6E4A30,#4A3122)}.ph.dk::after{color:#E6D3BB}
+.arch{border-radius:300px 300px 0 0}
+.oval{border-radius:50%}
+.heroimg{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;align-items:end;margin-top:64px}
+.heroimg .ph:nth-child(1){height:380px}.heroimg .ph:nth-child(2){height:500px}.heroimg .ph:nth-child(3){height:380px}
+.intro{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.intro>div{padding:52px 40px;border-right:1px solid var(--line)}.intro>div:last-child{border-right:0}
+.intro>div:first-child{padding-left:0}
+.intro h2{font-size:56px;line-height:1.05}
+.intro p{font-size:15px;color:var(--soft);margin-top:14px}
+.block{background:var(--brown);color:var(--ivory);margin-top:90px}
+.bgrid{display:grid;grid-template-columns:1fr 1.15fr 1fr}
+.bgrid>div{border-right:1px solid rgba(251,248,243,.35);padding:56px 44px}
+.bgrid>div:last-child{border-right:0;padding:0}
+.bgrid h2{font-size:58px;line-height:1.05;margin:10px 0 18px}
+.bgrid .sp{color:#E6D3BB}
+.bgrid p{font-size:15px;color:#F0E4D4;max-width:400px}
+.list{margin-top:30px}
+.list div{display:flex;justify-content:space-between;border-top:1px solid rgba(251,248,243,.3);padding:12px 0;font-size:15px}
+.list div span:last-child{font-family:Cardo,serif;font-style:italic;color:#E6D3BB}
+.cell{border-bottom:1px solid rgba(251,248,243,.35);padding:44px 40px}
+.cell:last-child{border-bottom:0}
+.cell h3{font-size:13px;letter-spacing:.28em;text-transform:lowercase;font-weight:400;margin-bottom:14px;color:#E6D3BB}
+.cell p{font-size:15px}
+.cell .q{font-family:Cardo,serif;font-style:italic;font-size:19px;margin-top:14px;color:var(--ivory)}
+.plan{padding:100px 0 90px}
+.plan .head{text-align:center;margin-bottom:54px}
+.plan h2{font-size:64px;margin-top:8px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.day{padding:30px 22px;border-right:1px solid var(--line)}.day:last-child{border-right:0}
+.day h4{font-family:Cardo,serif;font-weight:400;font-size:24px;margin-bottom:18px}
+.slot{margin-bottom:18px}.slot b{display:block;font-weight:400;font-size:14px;letter-spacing:.1em;color:var(--gold)}.slot i{font-style:normal;font-size:15px}
+.plan .note{text-align:center;margin-top:30px;font-family:Cardo,serif;font-style:italic;font-size:19px;color:var(--soft)}
+.new{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.new .txt{padding:90px 70px 90px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.new h2{font-size:72px;line-height:1.02;margin:14px 0 22px}.new h2 em{font-style:italic;color:var(--brown)}
+.new p{color:var(--soft);max-width:440px}
+.new .img{padding:60px 0 60px 70px}.new .img .ph{height:540px}
+.offers{background:var(--ivory);border-top:1px solid var(--line);padding:96px 0}
+.offers .head{text-align:center;margin-bottom:50px}.offers h2{font-size:58px;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.card{padding:46px 40px;border-right:1px solid var(--line);text-align:center}.card:last-child{border-right:0}
+.card h3{font-family:Cardo,serif;font-weight:400;font-size:32px;margin:12px 0}
+.card p{font-size:15px;color:var(--soft);margin-bottom:26px}
+.card .lk{font-family:Cardo,serif;font-size:19px;border-bottom:1px solid var(--gold)}
+.card.hl{background:var(--deep);color:var(--ivory)}.card.hl p,.card.hl .sp{color:#D9C2A3}
+footer{background:var(--beige);padding:70px 0 28px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:50px}
+footer h5{font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:400;margin-bottom:18px}
+footer p,footer li{font-size:15px;list-style:none;margin-bottom:6px;color:var(--soft)}
+.fbig{font-family:Cardo,serif;font-size:42px;line-height:1.05;color:var(--deep)!important}
+.nl{border-bottom:1px solid var(--deep);padding:10px 0;font-size:14px;color:var(--soft);margin-bottom:16px}
+.pill{display:inline-block;border:1px solid var(--deep);border-radius:40px;padding:10px 34px;font-family:Cardo,serif;font-size:18px;color:var(--deep)}
+.legal{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.06em;color:var(--soft);border-top:1px solid var(--line);padding-top:20px}
+.wm{background:var(--deep);color:#C9B79F;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-align:center;padding:14px}
+@media (max-width:700px){
+ .ph::after{font-size:22px}
+ .wrap{padding:0 22px}
+ .menu{gap:18px;font-size:12px;flex-wrap:wrap}
+ .logo{font-size:26px}
+ .hero{padding:50px 0 40px}.hero h1{font-size:54px}.hero p.sub{font-size:20px}
+ .heroimg{grid-template-columns:1fr 1fr;margin-top:40px}.heroimg .ph:nth-child(1){display:none}
+ .heroimg .ph:nth-child(2){height:300px}.heroimg .ph:nth-child(3){height:240px}
+ .intro{grid-template-columns:1fr}.intro>div{padding:34px 0;border-right:0;border-bottom:1px solid var(--line)}.intro>div:last-child{border-bottom:0}
+ .intro h2{font-size:42px}
+ .block{margin-top:50px}.bgrid{grid-template-columns:1fr}.bgrid>div{border-right:0;border-bottom:1px solid rgba(251,248,243,.35);padding:40px 22px}
+ .bgrid h2{font-size:42px}.bgrid .ph{height:300px}
+ .cell{padding:34px 22px}
+ .plan{padding:60px 0}.plan h2{font-size:44px}
+ .days{grid-template-columns:1fr 1fr}.day{border-bottom:1px solid var(--line)}.day:nth-child(2n){border-right:0}
+ .new{grid-template-columns:1fr}.new .txt{padding:56px 0;border-right:0}.new h2{font-size:46px}.new .img{padding:0 0 50px}.new .img .ph{height:320px}
+ .offers{padding:60px 0}.offers h2{font-size:40px}.cards{grid-template-columns:1fr}.card{border-right:0;border-bottom:1px solid var(--line)}
+ .fgrid{grid-template-columns:1fr;gap:30px}.legal{display:block}.legal span{display:block;margin-bottom:6px}
+}
+
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph.has::after{display:none}
+.mark{display:none}
+.price{font-family:Cardo,serif;font-size:24px;color:var(--brown);margin:-4px 0 12px}
+.card.hl .price{color:#E6D3BB}
+.cgrid{display:grid;grid-template-columns:1fr 1fr}
+.cgrid>div{padding:56px 44px;border-right:1px solid rgba(251,248,243,.35)}.cgrid>div:last-child{border-right:0;padding:0}
+.cgrid .ph{height:100%;min-height:420px;border-radius:0}
+.demo{background:var(--deep);color:#C9B79F;font-size:11px;letter-spacing:.26em;text-transform:uppercase;text-align:center;padding:14px}
+#err{padding:40px;text-align:center;font-family:Cardo,serif;font-size:22px}
+@media (max-width:700px){.cgrid{grid-template-columns:1fr}.cgrid>div{border-right:0;padding:40px 22px}.cgrid .ph{min-height:300px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const e=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ph=(img,leg,cls,style)=>{const has=img&&img.trim();return `<div class="ph ${cls||""} ${has?"has":""}" data-l="${e(leg)}" style="${style||""}">${has?`<img src="${e(img)}" alt="${e(leg)}">`:""}</div>`};
+fetch("content/site.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+ document.title=d.nom_studio+" — site de démonstration";
+ const book=d.lien_reservation?`href="${e(d.lien_reservation)}" target="_blank" rel="noopener"`:`href="#planning"`;
+ const h=d.hero, imgs=h.images||[];
+ document.getElementById("app").innerHTML=`
+<div class="top">${e(d.bandeau)}</div>
+<div class="wrap">
+ <header>
+  <div class="logo">${e(d.nom_studio)}<small>${e(d.sous_titre_logo)}</small></div>
+  <nav class="menu"><a href="#">Accueil</a><a href="#cours">Cours</a><a href="#planning">Planning</a><a href="#tarifs">Tarifs</a><a href="#contact">Contact</a></nav>
+ </header>
+ <section class="hero">
+  <h1 class="serif">${e(h.titre)} <em>${e(h.titre_italique)}</em></h1>
+  <p class="sub">${e(h.sous_titre)}</p>
+  <a class="book" ${book}>${e(h.bouton)} <i>↘</i></a>
+  <div class="heroimg">${imgs.slice(0,3).map((im,i)=>ph(im.image,im.legende,"arch"+(i==1?" dk":""))).join("")}</div>
+ </section>
+ <section class="intro">
+  <div><h2 class="serif">${e(d.intro.titre)}</h2></div>
+  <div><div class="sp">notre mission</div><p>${e(d.intro.mission)}</p></div>
+  <div><div class="sp">notre philosophie</div><p>${e(d.intro.philosophie)}</p></div>
+ </section>
+</div>
+<section class="block" id="cours">
+ <div class="wrap" style="padding:0"><div class="cgrid">
+  <div><div class="sp">l'équilibre</div><h2 class="serif" style="font-size:58px;line-height:1.05;margin:10px 0 18px">${e(d.cours.titre)}</h2><p>${e(d.cours.texte)}</p>
+   <div class="list">${(d.cours.liste||[]).map(c=>`<div><span>${e(c.nom)}</span><span>${e(c.tag)}</span></div>`).join("")}</div></div>
+  <div>${ph(d.cours.image,"le studio","dk")}</div>
+ </div></div>
+</section>
+<div class="wrap">
+ <section class="plan" id="planning">
+  <div class="head"><div class="sp">cette semaine</div><h2 class="serif">Le planning</h2></div>
+  <div class="days">${(d.planning||[]).map(j=>`<div class="day"><h4>${e(j.jour)}</h4>${(j.creneaux||[]).map(s=>`<div class="slot"><b>${e(s.heure)}</b><i>${e(s.cours)}</i></div>`).join("")}</div>`).join("")}</div>
+  <p class="note"><a ${book}>Réserver un cours ↘</a></p>
+ </section>
+</div>
+<section class="offers" id="tarifs">
+ <div class="wrap">
+  <div class="head"><div class="sp">commencer</div><h2 class="serif">Trouvez votre rituel</h2></div>
+  <div class="cards">${(d.offres||[]).map(o=>`<div class="card ${o.mise_en_avant?"hl":""}"><div class="sp">${e(o.etiquette)}</div><h3>${e(o.nom)}</h3><div class="price">${e(o.prix)}</div><p>${e(o.texte)}</p><a class="lk" ${book}>Réserver ↘</a></div>`).join("")}</div>
+ </div>
+</section>
+<footer id="contact">
+ <div class="wrap">
+  <div class="fgrid">
+   <div><p class="fbig">${e(d.nom_studio)}</p><p style="margin-top:10px">${e(d.sous_titre_logo)}</p></div>
+   <div><h5>Adresse</h5><p>${e(d.contact.adresse)}</p><p>${e(d.contact.ville)}</p></div>
+   <div><h5>Contact</h5><p>${e(d.contact.telephone)}</p><p>${e(d.contact.email)}</p><p>${e(d.contact.instagram)}</p></div>
+   <div><h5>Réserver</h5><p>Planning et réservations en ligne.</p><a class="pill" ${book} style="margin-top:12px">Réserver</a></div>
+  </div>
+  <div class="legal"><span>${e(d.contact.instagram)}</span><span>© ${new Date().getFullYear()} ${e(d.nom_studio)}</span></div>
+ </div>
+</footer>
+<div class="demo">Site de démonstration — réalisé par Aidan Breslin</div>`;
+}).catch(()=>{document.getElementById("app").innerHTML='<p id="err">Le contenu n\'a pas pu être chargé.</p>'});
+</script>
+</body>
+</html>

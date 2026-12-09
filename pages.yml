@@ -1,0 +1,83 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Contenu du site
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: bandeau, label: Bandeau du haut, type: string }
+      - { name: nom_studio, label: Nom du studio, type: string }
+      - { name: sous_titre_logo, label: Sous-titre du logo, type: string }
+      - name: hero
+        label: Haut de page
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: titre_italique, label: Titre (partie en italique), type: string }
+          - { name: sous_titre, label: Sous-titre, type: string }
+          - { name: bouton, label: Texte du bouton, type: string }
+          - name: images
+            label: Photos (3)
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: legende, label: Légende, type: string }
+      - name: intro
+        label: Présentation
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: mission, label: Notre mission, type: text }
+          - { name: philosophie, label: Notre philosophie, type: text }
+      - name: cours
+        label: Cours
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+          - name: liste
+            label: Liste des cours
+            type: object
+            list: true
+            fields:
+              - { name: nom, label: Nom du cours, type: string }
+              - { name: tag, label: Mot-clé, type: string }
+          - { name: image, label: Photo, type: image }
+      - name: planning
+        label: Planning
+        type: object
+        list: true
+        fields:
+          - { name: jour, label: Jour, type: string }
+          - name: creneaux
+            label: Créneaux
+            type: object
+            list: true
+            fields:
+              - { name: heure, label: Heure, type: string }
+              - { name: cours, label: Cours, type: string }
+      - name: offres
+        label: Tarifs
+        type: object
+        list: true
+        fields:
+          - { name: etiquette, label: Étiquette, type: string }
+          - { name: nom, label: Nom de l'offre, type: string }
+          - { name: prix, label: Prix, type: string }
+          - { name: texte, label: Description, type: text }
+          - { name: mise_en_avant, label: Mettre en avant, type: boolean }
+      - { name: lien_reservation, label: "Lien de réservation (bsport, Eversports…)", type: string }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: adresse, label: Adresse, type: string }
+          - { name: ville, label: NPA et ville, type: string }
+          - { name: telephone, label: Téléphone, type: string }
+          - { name: email, label: E-mail, type: string }
+          - { name: instagram, label: Instagram, type: string }
